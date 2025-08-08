@@ -4,6 +4,8 @@ A tiny macOS scratchpad for quick, disposable notes. Hit double Right Shift to p
 
 Useful for quick notes, ideas, or writing down momentary information without polluting your main notes.
 
+![A quick poem 🥀](./misc/violets.gif)
+
 ## What it does
 - Shred‑by‑default notes: text lives locally and auto‑deletes after a countdown
 - Double Right Shift to bring the window forward (app must be running)
