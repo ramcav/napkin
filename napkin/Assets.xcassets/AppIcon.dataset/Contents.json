@@ -1,6 +1,7 @@
 {
-  "colors" : [
+  "data" : [
     {
+      "filename" : "AppIcon.icns",
       "idiom" : "universal"
     }
   ],
