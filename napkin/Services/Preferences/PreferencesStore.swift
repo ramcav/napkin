@@ -13,14 +13,8 @@ final class PreferencesStore: ObservableObject {
     @AppStorage("gradientStyle") var gradientStyle: Int = 0
     @AppStorage("useGlassEffects") var useGlassEffects: Bool = true
 
-    @AppStorage("fallbackHotkeyKeyCode") var fallbackHotkeyKeyCode: Int = 45
-    @AppStorage("fallbackHotkeyUseCommand") var fallbackHotkeyUseCommand: Bool = true
-    @AppStorage("fallbackHotkeyUseOption") var fallbackHotkeyUseOption: Bool = true
-    @AppStorage("fallbackHotkeyUseControl") var fallbackHotkeyUseControl: Bool = false
-    @AppStorage("fallbackHotkeyUseShift") var fallbackHotkeyUseShift: Bool = false
     
     init() {
-        let defaults = UserDefaults.standard
         if gradientColorStartData == nil {
             gradientColorStartData = PreferencesStore.encodeColor(PreferencesStore.randomColor())
         }
@@ -64,4 +58,5 @@ final class PreferencesStore: ObservableObject {
         guard let components = try? JSONDecoder().decode([CGFloat].self, from: data), components.count == 4 else { return .blue }
         return Color(NSColor(calibratedRed: components[0], green: components[1], blue: components[2], alpha: components[3]))
     }
+    
 }

@@ -50,13 +50,13 @@ struct SettingsView: View {
 
             Section {
                 VStack(alignment: .leading, spacing: 6) {
-                    Text("Currently, custom key bindings are not supported. Use Double-press Right Shift (under enter) to open.")
+                    Text("Press Shift twice quickly to open the app from anywhere.")
                         .font(.subheadline)
                         .foregroundStyle(.secondary)
                         .fixedSize(horizontal: false, vertical: true)
                 }
             } header: {
-                Text("Key Binding")
+                Text("Global Hotkey")
             }
         }
         .formStyle(.grouped)
