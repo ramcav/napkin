@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		3876CF262E971615001662C2 /* HotKey in Frameworks */ = {isa = PBXBuildFile; productRef = 3876CF252E971615001662C2 /* HotKey */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		38AFF5B62E3D56340003BA33 /* napkin.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = napkin.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -36,6 +40,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				3876CF262E971615001662C2 /* HotKey in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -78,6 +83,7 @@
 			);
 			name = napkin;
 			packageProductDependencies = (
+				3876CF252E971615001662C2 /* HotKey */,
 			);
 			productName = shredder;
 			productReference = 38AFF5B62E3D56340003BA33 /* napkin.app */;
@@ -107,6 +113,9 @@
 			);
 			mainGroup = 38AFF5AD2E3D56340003BA33;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				3876CF242E971615001662C2 /* XCRemoteSwiftPackageReference "HotKey" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 38AFF5B72E3D56340003BA33 /* Products */;
 			projectDirPath = "";
@@ -341,6 +350,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		3876CF242E971615001662C2 /* XCRemoteSwiftPackageReference "HotKey" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/soffes/HotKey";
+			requirement = {
+				branch = main;
+				kind = branch;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		3876CF252E971615001662C2 /* HotKey */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3876CF242E971615001662C2 /* XCRemoteSwiftPackageReference "HotKey" */;
+			productName = HotKey;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 38AFF5AE2E3D56340003BA33 /* Project object */;
 }
